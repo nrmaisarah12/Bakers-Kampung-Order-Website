@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baker Kampung | Artisanal & Homemade Desserts</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-[#FAF7F2] text-[#2C2420] antialiased selection:bg-[#D4A373] selection:text-white">
+
+  <!-- Navbar Minimalist -->
+  <header class="sticky top-0 z-40 bg-[#FAF7F2]/90 backdrop-blur-md border-b border-[#E8DFD5]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#3E2723]">
+        Baker Kampung<span class="text-[#C88A55]">.</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#5C4D44]">
+        <a href="#menu" class="hover:text-[#3E2723] transition">Menu Dessert</a>
+        <a href="#tracking" class="hover:text-[#3E2723] transition">Track Order</a>
+        <a href="#contact" class="hover:text-[#3E2723] transition">Hubungi Kami</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#tracking" class="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-full border border-[#D5C7B8] hover:bg-[#EFE8DF] transition">
+          Semak Order
+        </a>
+        <button onclick="toggleCart()" class="relative bg-[#3E2723] text-[#FAF7F2] px-4 py-2 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-[#543731] transition shadow-sm">
+          <span>Troli</span>
+          <span id="cart-badge" class="bg-[#C88A55] text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section dengan 2 Gambar Katalog Sebenar -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div class="space-y-6">
+      <span class="inline-block text-xs uppercase tracking-widest font-semibold text-[#A46B39] bg-[#F2E8DC] px-3 py-1 rounded-full">
+        Freshly Baked Daily • Homemade
+      </span>
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-[#2C2420]">
+        Homemade dessert , Jom Order Sekarang.
+      </h1>
+      <p class="text-[#66564C] text-base sm:text-lg leading-relaxed max-w-md">
+        Tempah cheesetart, brownies, dan dessert kegemaran anda terus dari dapur Bakers Kampung. Pilih tarikh penghantaran dan pantau status tempahan anda dengan mudah.
+      </p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="#menu" class="bg-[#3E2723] text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#543731] transition shadow-sm">
+          Tempah Sekarang
+        </a>
+        <a href="https://wa.me/c/601124741445" target="_blank" class="border border-[#3E2723] text-[#3E2723] px-6 py-3 rounded-full text-sm font-medium hover:bg-[#EFE8DF] transition">
+          Katalog WhatsApp ↗
+        </a>
+      </div>
+
+      <!-- Social & Quick Contact Pills -->
+      <div class="pt-4 flex flex-wrap items-center gap-4 text-xs text-[#66564C]">
+        <a href="https://www.tiktok.com/@cikzuuuu?_r=1&_t=ZS-9BqrDfQFJjQ" target="_blank" class="flex items-center gap-1.5 hover:text-[#2C2420] underline underline-offset-4">
+          <span>TikTok @cikzuuuu</span>
+        </a>
+        <span>•</span>
+        <a href="https://wa.me/601124741445" target="_blank" class="hover:text-[#2C2420] underline underline-offset-4">
+          WA 1: 011-2474 1445
+        </a>
+        <span>•</span>
+        <a href="https://wa.me/60129893726" target="_blank" class="hover:text-[#2C2420] underline underline-offset-4">
+          WA 2: 012-989 3726
+        </a>
+      </div>
+    </div>
+
+    <!-- Susunan 2 Gambar Katalog Sebenar -->
+    <div class="relative">
+      <div class="grid grid-cols-12 gap-3 sm:gap-4 items-center">
+        <!-- Gambar Katalog Utama -->
+        <div class="col-span-7 aspect-[3/4] rounded-3xl overflow-hidden shadow-xl border border-[#E8DFD5] bg-[#EFE8DF]">
+          <img src="images/katalog-1.jpeg" alt="Menu Pilihan Utama Baker Kampung" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <!-- Gambar Katalog Kedua -->
+        <div class="col-span-5 aspect-[3/4] rounded-3xl overflow-hidden shadow-lg border border-[#E8DFD5] bg-[#EFE8DF] translate-y-4">
+          <img src="images/katalog-2.jpeg" alt="Koleksi Dessert Baker Kampung" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+      </div>
+
+      <!-- Kad Info Kecil -->
+      <div class="absolute -bottom-6 left-2 sm:left-4 bg-white/95 backdrop-blur px-4 py-3 rounded-2xl shadow-lg border border-[#E8DFD5] max-w-xs">
+        <p class="text-xs font-semibold text-[#A46B39]">100% Gambar Katalog Sebenar</p>
+        <p class="text-[11px] text-[#5C4D44] mt-0.5">Tempahan segar setiap hari mengikut tarikh pilihan anda.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu & Katalog Section -->
+  <section id="menu" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 border-t border-[#E8DFD5]">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+      <div>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#2C2420]">Menu Pilihan</h2>
+        <p class="text-sm text-[#66564C] mt-1">Semua harga yang dipaparkan adalah harga permulaan. Pilih dessert anda dan masukkan ke dalam troli untuk menempah.</p>
+      </div>
+
+      <!-- Filter Kategori -->
+      <div class="flex flex-wrap gap-2" id="category-filters">
+        <button type="button" onclick="filterMenu('all', this)" class="filter-btn active px-4 py-1.5 rounded-full text-xs font-medium bg-[#3E2723] text-white">Semua</button>
+        <button type="button" onclick="filterMenu('cheesetart', this)" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-[#EFE8DF] text-[#5C4D44] hover:bg-[#E2D6C8]">Cheesetart</button>
+        <button type="button" onclick="filterMenu('brownies', this)" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-[#EFE8DF] text-[#5C4D44] hover:bg-[#E2D6C8]">Brownies</button>
+        <button type="button" onclick="filterMenu('special', this)" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-[#EFE8DF] text-[#5C4D44] hover:bg-[#E2D6C8]">Tiramisu & Custom</button>
+      </div>
+    </div>
+
+    <!-- Grid Produk -->
+    <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Dijana oleh script.js -->
+    </div>
+
+    <div class="mt-10 text-center">
+      <a href="https://wa.me/c/601124741445" target="_blank" class="inline-flex items-center gap-2 text-sm font-medium text-[#A46B39] hover:text-[#3E2723] transition">
+        <span>Lihat katalog penuh & harga terkini di WhatsApp Catalog</span>
+        <span>→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Order Tracking Section -->
+  <section id="tracking" class="max-w-4xl mx-auto px-4 sm:px-6 py-16 border-t border-[#E8DFD5]">
+    <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8DFD5] shadow-sm">
+      <div class="text-center max-w-lg mx-auto">
+        <span class="text-xs uppercase tracking-widest font-semibold text-[#A46B39]">Status Tempahan</span>
+        <h2 class="font-serif text-3xl font-bold mt-1">Track Order Anda</h2>
+        <p class="text-sm text-[#66564C] mt-2">Masukkan ID Order (contoh: <span class="font-mono font-semibold text-[#2C2420]">BK-1001</span>) untuk melihat tarikh penghantaran dan status penyediaan dessert anda.</p>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+        <input type="text" id="track-input" placeholder="Masukkan ID Order (cth: BK-1001)" class="flex-1 px-4 py-3 rounded-xl border border-[#D5C7B8] text-sm focus:outline-none focus:border-[#3E2723] uppercase" />
+        <button onclick="trackOrder()" class="bg-[#3E2723] text-white px-6 py-3 rounded-xl text-sm font-medium hover:bg-[#543731] transition">
+          Semak Status
+        </button>
+      </div>
+
+      <!-- Paparan Keputusan Tracking -->
+      <div id="tracking-result" class="mt-8 hidden">
+        <!-- Dijana oleh script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Direct Contact -->
+  <footer id="contact" class="bg-[#2C2420] text-[#EFE8DF] py-14 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-white">Baker Kampung<span class="text-[#C88A55]">.</span></h3>
+        <p class="text-sm text-[#B8ABA2] mt-3 leading-relaxed">
+          Menyediakan aneka kek, brownies, dan pencuci mulut homemade yang segar untuk setiap majlis dan hari istimewa anda.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4">Hubungi & Tempahan WhatsApp</h4>
+        <ul class="space-y-2.5 text-sm text-[#D5C7B8]">
+          <li>
+            <a href="https://wa.me/601124741445" target="_blank" class="hover:text-white flex items-center gap-2">
+              <span>WhatsApp Utama:</span>
+              <span class="font-semibold text-white">011-2474 1445</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/60129893726" target="_blank" class="hover:text-white flex items-center gap-2">
+              <span>WhatsApp Kedua:</span>
+              <span class="font-semibold text-white">012-989 3726</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/c/601124741445" target="_blank" class="hover:text-white underline underline-offset-4">
+              Buka Katalog Produk WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4">Media Sosial</h4>
+        <a href="https://www.tiktok.com/@cikzuuuu?_r=1&_t=ZS-9BqrDfQFJjQ" target="_blank" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white px-4 py-2.5 rounded-xl text-sm transition">
+          <span>Ikuti TikTok @cikzuuuu</span>
+          <span>↗</span>
+        </a>
+        <div class="mt-6">
+          <button onclick="toggleAdminModal()" class="text-xs text-[#8C7D74] hover:text-[#D5C7B8] underline">
+            Panel Seller (Kemas Kini Status Order)
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 mt-10 pt-6 border-t border-white/10 text-xs text-[#8C7D74] flex justify-between">
+      <span>© 2026 Baker Kampung. Hak Cipta Terpelihara.</span>
+      <span>Dessert Store</span>
+    </div>
+  </footer>
+
+  <!-- Slide-over Cart & Direct Checkout Drawer -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleCart()" class="absolute inset-0 bg-black/40 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 h-full w-full max-w-md bg-[#FAF7F2] shadow-2xl flex flex-col justify-between overflow-y-auto">
+      <div class="p-6">
+        <div class="flex items-center justify-between pb-4 border-b border-[#E8DFD5]">
+          <h3 class="font-serif text-2xl font-bold">Troli Tempahan</h3>
+          <button onclick="toggleCart()" class="text-sm text-[#66564C] hover:text-[#2C2420] px-2 py-1">Tutup ✕</button>
+        </div>
+
+        <!-- Senarai Item Troli -->
+        <div id="cart-items" class="py-4 space-y-3 max-h-60 overflow-y-auto">
+          <!-- Dijana oleh script.js -->
+        </div>
+
+        <!-- Borang Maklumat Pelanggan & Tarikh Delivery -->
+        <form id="checkout-form" onsubmit="submitOrder(event)" class="mt-4 pt-4 border-t border-[#E8DFD5] space-y-3">
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#A46B39]">Maklumat Penghantaran</p>
+
+          <div>
+            <label class="block text-xs font-medium mb-1">Nama Pelanggan *</label>
+            <input type="text" id="cust-name" required placeholder="Contoh: Aina Sofea" class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-xs font-medium mb-1">No. Telefon *</label>
+              <input type="tel" id="cust-phone" required placeholder="01X-XXXXXXX" class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium mb-1">Kaedah *</label>
+              <select id="delivery-method" class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm">
+                <option value="Delivery">Delivery (Hantar)</option>
+                <option value="Self-Pickup">Self-Pickup</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-xs font-medium mb-1">Tarikh Order Delivery *</label>
+              <input type="date" id="delivery-date" required class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium mb-1">Slot Masa *</label>
+              <select id="delivery-time" class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm">
+                <option value="Pagi (10am - 1pm)">Pagi (10am - 1pm)</option>
+                <option value="Petang (2pm - 6pm)">Petang (2pm - 6pm)</option>
+                <option value="Malam (8pm - 10pm)">Malam (8pm - 10pm)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium mb-1">Alamat Delivery / Lokasi Pickup *</label>
+            <textarea id="cust-address" rows="2" required placeholder="Masukkan alamat penuh atau tulis 'Self-Pickup'" class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm"></textarea>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium mb-1">Nota / Ucapan Atas Kek (Pilihan)</label>
+            <input type="text" id="cust-note" placeholder="Contoh: Happy Birthday! / Kurang manis" class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium mb-1">Hantar Pengesahan Ke Nombor WhatsApp:</label>
+            <select id="wa-target" class="w-full px-3 py-2 rounded-lg border border-[#D5C7B8] bg-white text-sm">
+              <option value="601124741445">Admin 1 (011-2474 1445)</option>
+              <option value="60129893726">Admin 2 (012-989 3726)</option>
+            </select>
+          </div>
+
+          <div class="pt-3 border-t border-[#E8DFD5] flex items-center justify-between font-bold text-base">
+            <span>Jumlah Anggaran:</span>
+            <span id="cart-total">RM 0.00</span>
+          </div>
+
+          <button type="submit" class="w-full bg-[#3E2723] text-white py-3 rounded-xl text-sm font-semibold hover:bg-[#543731] transition shadow-md">
+            Sahkan Order & Jana ID Tracking
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Resit Order Diterima -->
+  <div id="receipt-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-[#E8DFD5] text-center space-y-4">
+      <div class="w-12 h-12 rounded-full bg-green-100 text-green-700 flex items-center justify-center mx-auto text-xl font-bold">✓</div>
+      <h3 class="font-serif text-2xl font-bold">Order Diterima!</h3>
+      <p class="text-sm text-[#66564C]">Simpan ID Order di bawah untuk semak status tempahan dan tarikh delivery anda.</p>
+
+      <div class="bg-[#FAF7F2] p-4 rounded-2xl border border-[#E8DFD5]">
+        <p class="text-xs text-[#66564C]">ID TRACKING ANDA</p>
+        <p id="receipt-id" class="font-mono text-2xl font-bold text-[#3E2723] mt-1">BK-0000</p>
+        <p id="receipt-date" class="text-xs text-[#A46B39] font-medium mt-1"></p>
+      </div>
+
+      <div class="space-y-2 pt-2">
+        <a id="wa-send-btn" href="#" target="_blank" class="block w-full bg-[#25D366] text-white py-3 rounded-xl text-sm font-semibold hover:opacity-95 transition">
+          Hantar Detail Order ke WhatsApp ↗
+        </a>
+        <button onclick="closeReceiptModal()" class="block w-full bg-[#EFE8DF] text-[#2C2420] py-2.5 rounded-xl text-sm font-medium hover:bg-[#E2D6C8] transition">
+          Selesai & Lihat Tracking
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Panel Seller (Untuk Tukar Status Order) -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 shadow-2xl border border-[#E8DFD5] max-h-[85vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-[#E8DFD5]">
+        <div>
+          <h3 class="font-serif text-xl font-bold">Panel Pengurusan Order (Baker Kampung)</h3>
+          <p class="text-xs text-[#66564C]">Kemas kini status supaya pelanggan boleh pantau di bahagian Track Order.</p>
+        </div>
+        <button onclick="toggleAdminModal()" class="text-sm text-[#66564C] hover:text-black">Tutup ✕</button>
+      </div>
+
+      <div id="admin-orders-list" class="mt-4 space-y-3">
+        <!-- Senarai order untuk seller -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
